@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PMK SV UNS — Persekutuan Mahasiswa Kristen Sekolah Vokasi UNS</title>
+<meta name="description" content="PMK SV UNS — rumah bagi mahasiswa Kristen Sekolah Vokasi Universitas Sebelas Maret untuk bertumbuh dalam iman, kasih, dan karya.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="#home" class="logo">
+
+      <!-- <svg class="logo-mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="23" fill="#E3A94C" opacity="0.15"/>
+        <path d="M24 6 L24 42 M12 16 L36 16" stroke="#E3A94C" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 6 C 30 12, 30 18, 24 24 C 18 18, 18 12, 24 6 Z" fill="#F4D58D" opacity="0.9"/> -->
+      </svg>
+
+       <img src="img/logo pmk sv uns.jpg" alt="Logo PMK SV UNS" class="logo-mark logo-circle">
+
+      
+      <span class="logo-text">
+        <span class="l1">PMK SV UNS</span>
+        <span class="l2">Persekutuan Mahasiswa Kristen</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#visi" class="nav-link">Visi</a></li>
+      <!--  <li><a href="#blog" class="nav-link">Blog</a></li> -->
+        <li><a href="#form" class="nav-link">Form</a></li>
+        <li><a href="#galeri" class="nav-link">Galeri</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-backdrop" id="navBackdrop"></div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-rays" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <g class="ray-group">
+        <g fill="#E3A94C" opacity="0.5">
+          <polygon points="940,60 970,60 1180,780 900,780"/>
+          <polygon points="900,60 920,60 1050,780 830,780" opacity="0.6"/>
+          <polygon points="860,60 875,60 950,780 770,780" opacity="0.4"/>
+          <polygon points="990,60 1010,60 1250,780 1000,780" opacity="0.3"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+      <span class="eyebrow">Persekutuan Mahasiswa Kristen</span>
+      <h1>PMK SV Universitas <em>Sebelas Maret</em></h1>
+      <p class="lead">Rumah bagi mahasiswa Kristen Sekolah Vokasi UNS untuk bertumbuh dalam iman, saling mengasihi dalam persekutuan, dan berkarya nyata bagi kampus serta sesama.</p>
+        <div class="footer-social hero-social">
+          <a href="https://www.instagram.com/pmksvuns?igsh=aHF3cnhmN2FpZGVx" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://youtube.com/@pmksvuns?si=HZNqOMy4gsY0_SVp" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:pmkvokasiuns@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      <!--  <a href="#form" class="btn btn-outline" data-open-modal="baru">Daftar Mahasiswa Baru</a> </div> -->
+      </div>
+      <div class="hero-verse">
+        <span class="quote-mark">“</span>
+        <p>Kamu adalah terang dunia. Demikianlah terangmu harus bercahaya di depan orang. — <span>Matius 5:14&nbsp;&amp;&nbsp;16</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>Gulir</span><span class="stick"></span></div>
+</section>
+
+<!-- ============ TENTANG ============ -->
+<section class="about" id="tentang">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <span class="eyebrow">Siapa Kami</span>
+        <h2 style="margin-top:12px; font-size:clamp(1.9rem,3.4vw,2.7rem); color:var(--indigo);">Tentang PMK</h2>
+        <p>PMK SV UNS adalah persekutuan mahasiswa Kristen di lingkungan Sekolah Vokasi Universitas Sebelas Maret. Kami menjadi tempat berkumpul, bertumbuh, dan saling menguatkan bagi mahasiswa yang ingin menghidupi imannya di tengah dunia pendidikan vokasi.</p>
+        <p>Di sini, belajar keterampilan dan membangun karakter berjalan beriringan — berakar pada Firman Tuhan, bertumbuh dalam persekutuan, dan berbuah dalam karya nyata bagi kampus serta masyarakat.</p>
+        <div class="about-stats">
+          <div><strong>5</strong><span>Program Misi</span></div>
+         <!-- <div><strong>6</strong><span>Bidang Pelayanan</span></div> -->
+          <div><strong>1</strong><span>Keluarga di Kristus</span></div>
+        </div>
+      </div>
+      <div class="about-art">
+       <!-- <svg viewBox="0 0 500 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"> 
+          <defs>
+            <radialGradient id="artGlow" cx="50%" cy="20%" r="70%">
+              <stop offset="0%" stop-color="#E3A94C" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#E3A94C" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="500" height="520" fill="url(#artGlow)"/>
+          <g stroke="#F4D58D" stroke-width="1" opacity="0.25">
+            <line x1="0" y1="120" x2="500" y2="120"/>
+            <line x1="0" y1="260" x2="500" y2="260"/>
+            <line x1="0" y1="400" x2="500" y2="400"/>
+          </g>
+          <circle cx="250" cy="200" r="70" fill="none" stroke="#E3A94C" stroke-width="2" opacity="0.6"/>
+          <path d="M250 150 L250 250 M215 190 L285 190" stroke="#F4D58D" stroke-width="3" stroke-linecap="round"/>
+          <g opacity="0.85">
+            <path d="M160 340 q90 -60 180 0 v40 q-90 -50 -180 0 z" fill="#6E9481"/>
+          </g>
+          <g fill="#F4D58D" opacity="0.9">
+            <circle cx="90" cy="90" r="4"/>
+            <circle cx="420" cy="150" r="3"/>
+            <circle cx="380" cy="60" r="2.5"/>
+            <circle cx="70" cy="420" r="3"/>
+            <circle cx="440" cy="440" r="4"/>
+          </g>
+        </svg> -->
+
+            <img src="img/tentang.jpeg" alt="Tentang PMK SV UNS" class="about-image">
+        <div class="badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#F4D58D" stroke-width="1.6"><path d="M12 21s-7-4.35-9.5-9C.5 8 3 4 7 4c2 0 3.5 1 5 3 1.5-2 3-3 5-3 4 0 6.5 4 4.5 8-2.5 4.65-9.5 9-9.5 9z"/></svg>
+          <p><strong>Berakar &amp; Bertumbuh</strong>Firman, persekutuan, dan karya nyata dalam satu langkah iman.</p> 
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISI ============ -->
+<section class="vision" id="visi">
+  <div class="container reveal">
+    <span class="eyebrow">Arah Langkah Kami</span>
+    <h2 style="color:var(--paper); margin-top:14px; font-size:clamp(1.9rem,3.4vw,2.5rem);">Visi</h2>
+    <blockquote><span class="mark">“</span>Mahasiswa dari berbagai perguruan tinggi yang mati rohani, dihidupkan dalam Kristus dan ditolong bertumbuh dewasa serupa Yesus.<span class="mark">”</span></blockquote>
+    <p class="vision-verse">—  (Matius 28:19-20, Efesus 4:1-16).</p>
+  </div>
+</section>
+
+<!-- ============ MISI ============ -->
+<section class="misi" id="misi">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Lima Langkah</span>
+      <h2>Misi</h2>
+      <p>Lima pijakan yang menuntun perjalanan pelayanan kami, dari akar iman hingga buah bagi sesama.</p>
+    </div>
+    <div class="misi-track" id="misiTrack">
+      <div class="misi-card"><div class="misi-num">M1</div><span class="tag">MEMBAWA MAHASISWA KEPADA YESUS</span><ul>
+        <li>Prata</li>
+        <li>Training Konselor</li>
+        <li>Camp Soteria</li>
+    </ul>
+  </div>
+      <div class="misi-card"><div class="misi-num">M2</div><span class="tag">MENOLONG MAHASISWA BERTUMBUH KE ARAH KRISTUS</span><ul>
+        <li>KTBK</li>
+        <li>Camp Trafo</li>
+        <li>Persekutuan Umum</li>
+    </ul></div>
+      <div class="misi-card"><div class="misi-num">M3</div><span class="tag">MELATIH MAHASISWA MENJADI PELAYAN KRISTUS</span><ul>
+        <li>Training Musik</li>
+        <li>Training Manajemen</li>
+        <li>Leadership Camp</li>
+        <li>OBAMA (Olahraga Bareng M Tiga)</li>
+    </ul></div>
+      <div class="misi-card"><div class="misi-num">M4</div><span class="tag">MENGUTUS MAHASISWA BAGI KRISTUS</span><ul>
+        <li>Pengutusan</li>
+        <li>Visitasi dan Jejaringan</li>
+    </ul></div>
+      <div class="misi-card"><div class="misi-num">M5</div><span class="tag">MENDOAKAN MAHASISWA SENANTIASA KEPADA KRISTUS</span><ul>
+        <li>Kartu Doa</li>
+        <li>Bible Reading</li>
+        <li>Doa Malam</li>
+        <li> Domba (Doa dan Main Bareng)</li>
+    </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PELAYANAN ============ -->
+<section class="ministries" id="pelayanan">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Bertumbuh Bersama</span>
+      <h2>Pelayanan</h2>
+      <p>Berbagai wadah pelayanan yang bisa kamu ikuti untuk bertumbuh dan melayani bersama PMK SV UNS.</p>
+    </div>
+    <div class="min-grid reveal-stagger">
+      <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M12 21C7 17 3 13.5 3 9.5 3 6.5 5.5 4 8.5 4c1.7 0 3 .8 3.5 2 .5-1.2 1.8-2 3.5-2C18.5 4 21 6.5 21 9.5 21 13.5 17 17 12 21z"/></svg></div>
+        <h3>Persekutuan Umum PMK SV</h3>
+        <p>Waktu untuk berdoa bersama, membawa pergumulan dan syukur ke hadapan Tuhan.
+          Setiap hari Rabu jam 17.30 di Gereja Kampus UNS,
+        </p>
+      </div>
+      <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M4 19V6a2 2 0 012-2h9l5 5v10a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M15 4v5h5M8 13h8M8 17h5"/></svg></div>
+        <h3>KTBK</h3>
+        <p>Kelompok Tumbuh Bersama Kontekstual adalah kelompok kecil untuk bertumbuh bersama dalam pengenalan akan Firman Tuhan.</p>
+      </div>
+      <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M9 18V5l12-2v13M9 18a3 3 0 11-6 0 3 3 0 016 0zM21 16a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+        <h3>Pujian &amp; Penyembahan</h3>
+        <p>Tim musik yang melayani lewat nyanyian dan alat musik dalam setiap ibadah.</p>
+      </div>
+      <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M22 12h-6l-2 3h-4l-2-3H2M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg></div>
+        <h3>Agenda  PMK</h3>
+        <ul>
+          <li>PU PMK SV: setiap hari Rabu (17.30)</li>
+          <li>PU PMK UNS: setiap hari Jumat (11.30)</li>
+          <li>PRS PMKS: setiap hari Senin (17.00)</li>
+        </ul>
+      </div>
+      <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div>
+        <h3>DOA MALAM</h3>
+        <p>Pelayanan doa malam untuk memperkuat iman dan kebersamaan dalam komunitas. Setiap hari Senin</p>
+      </div>
+     <!-- <div class="min-card">
+        <div class="min-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></div>
+        <h3>Kepemimpinan</h3>
+        <p>Pelatihan dan kaderisasi pengurus untuk menumbuhkan pemimpin yang melayani.</p>
+      </div>
+    </div>
+  </div>-->
+</section>
+
+<!-- ============ BLOG ============ 
+<section class="blog" id="blog">
+  <div class="container">
+    <div class="blog-head-row">
+      <div class="section-head reveal">
+        <span class="eyebrow">Cerita &amp; Refleksi</span>
+        <h2>Blog Terbaru</h2>
+      </div>
+      <a href="#" class="btn btn-dark btn-sm reveal">Lihat Semua Tulisan</a>
+    </div>
+
+    <div class="blog-grid reveal-stagger">
+      <article class="blog-card">
+        <div class="blog-thumb">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#223357"/><circle cx="320" cy="40" r="60" fill="#E3A94C" opacity="0.35"/><path d="M0 190 Q100 140 200 180 T400 160 V250 H0 Z" fill="#3F5B4E"/></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>12 Jul 2026</span><span class="dot"></span><span>Refleksi</span></div>
+          <h3>Menemukan Makna Vokasi dalam Terang Firman</h3>
+          <p>Bagaimana keterampilan yang kita pelajari di bangku vokasi bisa menjadi ladang pelayanan bagi Tuhan.</p>
+          <a href="#" class="blog-link">Baca selengkapnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-thumb">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#3F5B4E"/><polygon points="0,250 80,120 160,250" fill="#2c4238"/><polygon points="120,250 220,90 320,250" fill="#33493d"/><circle cx="330" cy="60" r="26" fill="#F4D58D" opacity="0.8"/></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>28 Jun 2026</span><span class="dot"></span><span>Kegiatan</span></div>
+          <h3>Refleksi Retreat PMK SV UNS 2026</h3>
+          <p>Momen kebersamaan, keheningan, dan pemulihan yang membawa kami lebih dekat kepada-Nya.</p>
+          <a href="#" class="blog-link">Baca selengkapnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-thumb">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#16233F"/><g stroke="#E3A94C" stroke-width="2" opacity="0.6"><line x1="200" y1="30" x2="200" y2="220"/><line x1="120" y1="80" x2="280" y2="80"/></g><circle cx="200" cy="55" r="22" fill="#E3A94C" opacity="0.5"/></svg>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>03 Jun 2026</span><span class="dot"></span><span>Renungan</span></div>
+          <h3>Menjadi Terang di Tengah Rutinitas Kampus</h3>
+          <p>Hal-hal kecil yang bisa kita lakukan setiap hari untuk memancarkan kasih Kristus di kampus.</p>
+          <a href="#" class="blog-link">Baca selengkapnya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section> -->
+
+<!-- ============ FORM ============ -->
+<section class="forms" id="form">
+
+  
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Terhubung Dengan Kami</span>
+      <h2>Kartu &amp; Formulir</h2>
+      <p>Bagikan pergumulan, kesaksian, atau bergabunglah menjadi bagian dari keluarga PMK SV UNS.</p>
+    </div>
+    
+<div id="formContainer" class="form-cards-grid"></div>
+
+  </div>
+</section>
+
+<!-- ============ GALERI ============ -->
+<section class="gallery" id="galeri">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Momen Kebersamaan</span>
+      <h2>Galeri</h2>
+      <p>Sepenggal kisah perjalanan pelayanan PMK SV UNS dari waktu ke waktu.</p>
+    </div>
+    <div class="gal-grid reveal-stagger" id="galGrid">
+      <div class="gal-item" data-caption="Persekutuan Umum PMK SV">
+      <img src="img/PU.jpeg" alt="Persekutuan Umum PMK SV">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">Persekutuan Umum PMK SV</div>
+      </div>
+      <div class="gal-item" data-caption="camp Soteria">
+        <img src="img/caamp Soteria.jpeg" alt="camp Soteria">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">camp Soteria</div>
+      </div>
+      <div class="gal-item" data-caption="Paskah bersama">
+        <img src="img/paskah bersama.jpeg" alt="Paskah bersama">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">Paskah bersama</div>
+      </div>
+      <div class="gal-item" data-caption="Natal Bersama">
+        <img src="img/natal bersama.jpeg" alt="Natal Bersama">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">Natal Bersama</div>
+      </div>
+      <div class="gal-item" data-caption="Prata">
+        <img src="img/prata.jpeg" alt="Prata">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">Prata</div>
+      </div>
+      <div class="gal-item" data-caption="PU Colab PMK SV UNDIP x PMK SV UNS">
+        <img src="img/Sv uns x Sv undip.jpeg" alt="PU Colab PMK SV UNDIP x PMK SV UNS">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">PU Colab PMK SV UNDIP x PMK SV UNS</div>
+      </div>
+      <div class="gal-item" data-caption="PU Colab PMKT UNS x PMK SV UNS">
+        <img src="img/sv x pmkt.jpeg." alt="PU Colab PMKT UNS x PMK SV UNS">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">PU Colab PMKT UNS x PMK SV UNS</div>
+      </div>
+      <div class="gal-item" data-caption="Domba">
+        <img src="img/Domba.jpeg" alt="Domba">
+        <div class="gal-zoom"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="gal-caption">Domba </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <!--<svg class="logo-mark" viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="23" fill="#E3A94C" opacity="0.15"/>
+            <path d="M24 6 L24 42 M12 16 L36 16" stroke="#E3A94C" stroke-width="2.4" stroke-linecap="round"/>
+          </svg> -->
+           <img src="img/logo pmk sv uns.jpg" alt="Logo PMK SV UNS" class="logo-mark logo-circle">
+
+          <span class="logo-text"><span class="l1">PMK SV UNS</span><span class="l2">Persekutuan Mahasiswa Kristen</span></span>
+        </a>
+        <p>Rumah bagi mahasiswa Kristen Sekolah Vokasi UNS untuk bertumbuh dalam iman, kasih, dan karya nyata.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/pmksvuns?igsh=aHF3cnhmN2FpZGVx" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://youtube.com/@pmksvuns?si=HZNqOMy4gsY0_SVp" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:pmkvokasiuns@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#visi">Visi</a></li>
+        <!--  <li><a href="#blog">Blog</a></li> -->
+          <li><a href="#pelayanan">Pelayanan</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <ul>
+          <li><a href="#form" data-open-modal="doa">Kartu Doa</a></li>
+          <li><a href="#form" data-open-modal="kesaksian">Kartu Kesaksian</a></li>
+          <li><a href="#form" data-open-modal="baru">Mahasiswa Baru</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:pmkvokasiuns@gmail.com">pmkvokasiuns@gmail.com</a></li>
+          <li><a href="https://vokasi.uns.ac.id/">Sekolah Vokasi UNS, Surakarta</a></li>
+          <li><a href="https://www.instagram.com/pmksvuns?igsh=aHF3cnhmN2FpZGVx">@pmksvuns — Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PMK SV UNS. Dibuat dengan kasih untuk kemuliaan-Nya.</span>
+      <a href="#home" class="back-top">Kembali ke atas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODALS ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose"><svg viewBox="0 0 24 24" fill="none" stroke="#16233F" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+
+    <div id="formArea">
+      <div class="form-icon" id="modalIcon"></div>
+      <h3 id="modalTitle">Kartu Doa</h3>
+      <p class="sub" id="modalSub">Bagikan pergumulanmu, mari kita doakan bersama.</p>
+
+      <form id="modalForm">
+        <div class="field" id="fieldNama">
+          <label for="inpNama">Nama</label>
+          <input type="text" id="inpNama" placeholder="Nama kamu">
+        </div>
+        <div class="checkline" id="fieldAnon">
+          <input type="checkbox" id="inpAnon">
+          <label for="inpAnon">Kirim sebagai anonim</label>
+        </div>
+
+        <div class="field" id="fieldProdi" style="display:none;">
+          <label for="inpProdi">Program Studi</label>
+          <input type="text" id="inpProdi" placeholder="Contoh: D3 Teknik Mesin">
+        </div>
+        <div class="field" id="fieldAngkatan" style="display:none;">
+          <label for="inpAngkatan">Angkatan</label>
+          <input type="text" id="inpAngkatan" placeholder="Contoh: 2026">
+        </div>
+        <div class="field" id="fieldWA" style="display:none;">
+          <label for="inpWA">No. WhatsApp</label>
+          <input type="tel" id="inpWA" placeholder="08xx xxxx xxxx">
+        </div>
+        <div class="field" id="fieldEmail" style="display:none;">
+          <label for="inpEmail">Email</label>
+          <input type="email" id="inpEmail" placeholder="nama@email.com">
+        </div>
+
+        <div class="field" id="fieldPesan">
+          <label for="inpPesan" id="lblPesan">Pokok Doa</label>
+          <textarea id="inpPesan" placeholder="Tuliskan di sini..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold">Kirim</button>
+      </form>
+    </div>
+
+    <div class="form-success" id="formSuccess">
+      <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+      <h3 id="successTitle">Terima kasih!</h3>
+      <p id="successText">Kartumu sudah kami terima. Tuhan memberkati.</p>
+      <button class="btn btn-dark" style="margin-top:22px; width:100%;" id="successClose">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="lightbox-inner" id="lightboxInner"></div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+  <span id="toastText">Berhasil dikirim</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
